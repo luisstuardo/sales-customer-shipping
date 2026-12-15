@@ -12,10 +12,24 @@ This Power BI report explores where a US superstore earns its profit, how often 
 | **Customer Analysis** | Unique customers, repeat customers, and average order value. Find the top 10 customers by total profit and compare profit by segment. The segment tooltip adds customer counts and sales. |
 | **Shipping & Returns** | Average days to ship, returned orders, and return rate. Compare shipping times by region and ship mode in the matrix. |
 
+## Dashboard previews
+
+### Sales Performance
+
+![Sales Performance dashboard with sales and profit KPIs, monthly trends, and breakdowns by region and category](assets/sales-performance.png)
+
+### Customer Analysis
+
+![Customer Analysis dashboard filtered to 2023–2024, showing customer KPIs, the top 10 customers by profit, and profit by segment](assets/customer-analysis.png)
+
+### Shipping & Returns
+
+![Shipping and Returns dashboard for 2023–2026, showing the return rate and average days to ship by region and ship mode](assets/shipping-and-returns.png)
+
 ## Key findings
 
 - **Sales** — Across the full period, West led regional sales at **$739.81K**. Technology accounted for **36.1% of sales** and **50.1% of profit**.
-- **Customers** — With the year filter set to **2023–2025**, **737 of 793 customers (92.9%)** placed at least two orders. Consumer led segment profit at **$90.1K**, or **45.9%** of total profit for that period.
+- **Customers** — With the year filter set to **2023–2024**, **581 of 736 customers (78.9%)** placed at least two orders. Consumer led segment profit at **$53.78K**, or **47.29%** of total profit for that period.
 - **Shipping** — Across **2023–2026**, orders took **3.96 days** to ship on average, and **296 orders (5.79%)** were marked as returned. Regional averages ranged from **3.94 to 4.00 days**. By ship mode, the average ranged from **0.05 days for Same Day** to **4.99 days for Standard Class**.
 
 ## Data preparation and measures
